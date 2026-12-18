@@ -1,7 +1,6 @@
 1. Day 1 – Environment and application setup
    
    React, Node.js, Python and FastAPI.
-   Current lesson
 2. Day 2 – Python fundamentals
    
    Variables, data types, conditions, loops, functions and data structures. Start building Python task-management logic.
