@@ -43,3 +43,36 @@ python -m venv venv
 venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
 python -m uvicorn main:app --reload --port 8000
+
+
+
+## Day 2 - Python Task Management
+
+### Implemented Features
+
+- Task creation
+- Task retrieval
+- Task updates
+- Task deletion
+- Task completion
+- Case-insensitive search
+- Priority filtering
+- Task analytics
+- Input validation
+- Basic automated testing
+
+### Run Python Task Manager
+
+cd ai-service
+python task_manager.py
+
+### Run Tests
+
+python -m unittest discover -s tests -v
+
+### Current Limitations
+
+- Tasks are stored in memory.
+- Data is lost when the application exits.
+- Authentication is not implemented yet.
+- Database integration is planned.
